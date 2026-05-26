@@ -10,7 +10,9 @@ Página web para una floristería artesanal desarrollada como proyecto de DAM.
 
 ## Funcionalidades
 - Catálogo de productos
-- (añade las funcionalidades reales de tu proyecto)
+- Diferentes páginas como Inicio, Servicios o contacto
+- Posicionamiento con google maps
+- Imágenes
 
 ## Autor
 Bruno Saldaña Calvo
